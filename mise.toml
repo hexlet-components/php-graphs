@@ -9,7 +9,8 @@ typos = "latest"
 rumdl = "latest"
 lychee = "latest"
 jactionlint = "latest"
-betterleaks = "latest"
+# Закреплён мажор: во второй версии сменились параметры командной строки
+betterleaks = "2"
 "npm:@commitlint/cli" = "latest"
 "npm:@commitlint/config-conventional" = "latest"
 
