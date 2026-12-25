@@ -1,5 +1,14 @@
 # Changelog
 
+## [2.0.2](https://github.com/hexlet-components/php-graphs/compare/v2.0.1...v2.0.2) (2026-12-25)
+
+
+### Miscellaneous Chores
+
+* **deps:** bump the github-actions-minor-patch group with 2 updates ([#11](https://github.com/hexlet-components/php-graphs/issues/11)) ([22f1040](https://github.com/hexlet-components/php-graphs/commit/22f1040cf625ad89d27c5d3656434cefaa5fe2a6))
+* **deps:** bump the github-actions-minor-patch group with 2 updates ([#12](https://github.com/hexlet-components/php-graphs/issues/12)) ([4111621](https://github.com/hexlet-components/php-graphs/commit/411162194a3295de8f5f4a181ba052f764a6bb2a))
+* **guardrails:** hk, commitlint, rumdl, typos, lychee, betterleaks ([a09dfbb](https://github.com/hexlet-components/php-graphs/commit/a09dfbb1ac73dcfc2ed18de6e5caacb0854a9820))
+
 ## [2.0.1](https://github.com/hexlet-components/php-graphs/compare/v2.0.0...v2.0.1) (2026-08-18)
 
 
